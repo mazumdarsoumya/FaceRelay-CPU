@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. A manuscript describing it is in preparation."
+type: software
+title: "FaceRelay-CPU"
+abstract: "CPU-only coding of facial and head motion in self-contained datagrams, with reference-conditioned portrait reconstruction, archived measurements and external baselines."
+version: "0.4.0"
+# date-released and doi: add when the release exists. license: add when the points in RELEASE_CHECKLIST.md are settled.
+repository-code: "https://github.com/mazumdarsoumya/FaceRelay-CPU"
+authors:
+  - family-names: Mazumdar
+    given-names: Soumya
+    email: reachme@soumyamazumdar.com
+    orcid: "https://orcid.org/0009-0006-3521-9557"
+contact:
+  - family-names: Mazumdar
+    given-names: Soumya
+    email: reachme@soumyamazumdar.com
+    orcid: "https://orcid.org/0009-0006-3521-9557"
+keywords:
+  - facial motion coding
+  - multimedia communication
+  - transform coding
+  - blendshapes
+  - error resilience
+  - CPU only
+references:
+  - type: unpublished
+    title: "FaceRelay-CPU: Geometry-Weighted Block Coding for Low-Bitrate Facial Motion Transmission"
+    status: in-preparation
+    authors:
+      - family-names: Mazumdar
+        given-names: Soumya
+        orcid: "https://orcid.org/0009-0006-3521-9557"
+      - family-names: Rakesh
+        given-names: Vineet Kumar
+      - family-names: Samanta
+        given-names: Tapas
