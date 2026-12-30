@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; for rep in 1 2 3; do for s in 128 256 384 512; do for c in 0 0,1; do n=$(echo $c | tr -d ,); OPENBLAS_NUM_THREADS=1 taskset -c $c python run_time.py $s ${s}_c${n}_r$rep 2>/dev/null; done; done; done
