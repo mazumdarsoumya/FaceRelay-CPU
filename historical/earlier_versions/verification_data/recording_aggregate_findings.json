@@ -1,0 +1,36 @@
+{
+  "source": "User-supplied 2026-09-11 21.45.57 screen recording; private frames excluded from release",
+  "decoded_frames": 341,
+  "video_duration_s": 34.616667,
+  "last_frame_timestamp_s": 34.6,
+  "raster_analysis_resolution": [1470, 956],
+  "receiver_panel_xyxy": [990, 287, 1460, 758],
+  "flat_row_definition": "For each receiver-panel row, per-channel 95th minus 5th RGB percentile < 8 for all channels",
+  "median_flat_row_fraction_before_32s": 0.42250530785562634,
+  "manual_mouth_case": {
+    "frame_index_zero_based": 70,
+    "timestamp_s": 9.383333,
+    "method": "Manual inner-mouth contour reading on 4x displayed raster with 10-pixel grid; approximate endpoints, +/-2 raster pixels. No detector-derived accuracy claim.",
+    "source_inner_mouth_bounds_xyxy": [220, 396, 253, 420],
+    "receiver_inner_mouth_bounds_xyxy": [1168, 580, 1208, 597],
+    "source_aperture_over_width": 0.7272727272727273,
+    "receiver_aperture_over_width": 0.425,
+    "limitation": "One inspected event; normalized aperture/width proxy, not aligned landmark NME or a population benchmark. Source and displayed receiver are not independently time-shifted."
+  },
+  "blink_review": {
+    "frames_inspected_consecutively": [228, 243],
+    "timestamps_s": [30.816667, 32.633333],
+    "observation": "Source eyes close across multiple displayed frames; the receiver retains visibly open eye texture. Persistence exceeds a single display-frame delay.",
+    "frame_234_displayed_source_blendshapes": {"eyeBlinkLeft": 0.61, "eyeBlinkRight": 0.49, "eyeSquintLeft": 0.47, "eyeSquintRight": 0.33},
+    "measurement_source": "OCR checked against displayed text; rounded sender values, not recovered original SCL packets."
+  },
+  "pose_case": {
+    "frame": 240,
+    "timestamp_s": 32.433333,
+    "displayed_source_yaw_degrees": 30.12,
+    "repository_default_yaw_limit_degrees": 15,
+    "interpretation": "Displayed source motion exceeds the default single-image safety range. Exact original launch options and receiver profile were not supplied."
+  },
+  "unmeasured": ["MediaPipe source/output NME", "output-extracted jaw and pose trajectories", "output-extracted blink event F1", "A/V lag", "perceptual naturalness"],
+  "unavailable_reason": "OpenCV and MediaPipe wheels could not be installed in this execution environment. The original session SCL and prepared reference profile were not supplied."
+}

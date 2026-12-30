@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "method": "H264",
+      "encoder": "libx264",
+      "target_kbps": 32,
+      "actual_container_kbps": 29.58,
+      "output_bytes": 22185,
+      "encode_seconds": 0.15831230899993898,
+      "fps": 30.0,
+      "width": 256,
+      "height": 256,
+      "full_frame_psnr_db": 33.46990995459133,
+      "full_frame_ssim": 0.9448995669428736,
+      "encoder_options": [
+        "-preset",
+        "medium"
+      ],
+      "source_sha256": "03980fbe1aefc7f11923e3bb3d48724f80da105674dafe8396ea7018aa930af2"
+    },
+    {
+      "method": "HEVC",
+      "encoder": "libx265",
+      "target_kbps": 32,
+      "actual_container_kbps": 37.456,
+      "output_bytes": 28092,
+      "encode_seconds": 0.47426735999988523,
+      "fps": 30.0,
+      "width": 256,
+      "height": 256,
+      "full_frame_psnr_db": 36.68454556433972,
+      "full_frame_ssim": 0.9713846607232989,
+      "encoder_options": [
+        "-preset",
+        "medium",
+        "-x265-params",
+        "pools=1:frame-threads=1:log-level=error"
+      ],
+      "source_sha256": "03980fbe1aefc7f11923e3bb3d48724f80da105674dafe8396ea7018aa930af2"
+    },
+    {
+      "method": "AV1",
+      "encoder": "libaom-av1",
+      "target_kbps": 32,
+      "actual_container_kbps": 35.424,
+      "output_bytes": 26568,
+      "encode_seconds": 1.9980909139999312,
+      "fps": 30.0,
+      "width": 256,
+      "height": 256,
+      "full_frame_psnr_db": 39.97249815304043,
+      "full_frame_ssim": 0.9825565553999225,
+      "encoder_options": [
+        "-cpu-used",
+        "6",
+        "-row-mt",
+        "1"
+      ],
+      "source_sha256": "03980fbe1aefc7f11923e3bb3d48724f80da105674dafe8396ea7018aa930af2"
+    }
+  ],
+  "unavailable_encoders": [],
+  "protocol": "Same source CFR grid, aspect-fit dimensions, no audio; single-pass target bitrate, actual MP4 bytes reported. CPU encode wall time includes startup. Presets recorded, no claim of globally optimal codec tuning."
+}

@@ -1,0 +1,87 @@
+{
+  "results": [
+    {
+      "method": "V2.1",
+      "rendered_frames": 540,
+      "mean_ms": 27.296917585187185,
+      "median_ms": 26.993546499852528,
+      "p95_ms": 29.155806599646894,
+      "fps": 36.63417295668047,
+      "stage_mean_ms": {
+        "controls_ms": 0.14683958333905509,
+        "geometry_ms": 1.1555689351890006,
+        "warp_ms": 25.46103801666117,
+        "mouth_ms": 0.5310753333307932,
+        "composite_ms": 0.002395716667167478,
+        "portrait_render_ms": 27.296917585187185
+      },
+      "configuration": {
+        "width": 256,
+        "height": 256,
+        "smoothing": "ema",
+        "alpha": 0.72,
+        "yaw_limit": 15.0,
+        "pitch_limit": 12.0,
+        "roll_limit": 15.0,
+        "expression_gain": 0.85,
+        "velocity_limit": 12.0,
+        "background": "reference",
+        "backend": "numpy"
+      }
+    },
+    {
+      "method": "V2.2",
+      "rendered_frames": 540,
+      "mean_ms": 20.5122688518385,
+      "median_ms": 20.322883500057287,
+      "p95_ms": 21.7696526000509,
+      "fps": 48.75131109206239,
+      "stage_mean_ms": {
+        "controls_ms": 0.15738917592258345,
+        "geometry_ms": 1.1990503666631278,
+        "warp_ms": 18.5579319148162,
+        "mouth_ms": 0.5957914333302378,
+        "composite_ms": 0.002105961106348399,
+        "portrait_render_ms": 20.5122688518385
+      },
+      "configuration": {
+        "width": 256,
+        "height": 256,
+        "smoothing": "ema",
+        "alpha": 0.72,
+        "yaw_limit": 15.0,
+        "pitch_limit": 12.0,
+        "roll_limit": 15.0,
+        "expression_gain": 0.85,
+        "velocity_limit": 12.0,
+        "background": "reference",
+        "backend": "numpy",
+        "framing": "face",
+        "reference_relative": true,
+        "jaw_gain": 1.5,
+        "mouth_gain": 1.0,
+        "smile_gain": 1.0,
+        "blink_gain": 1.0,
+        "blink_response": 1.6,
+        "brow_gain": 1.0,
+        "pose_gain": 1.0,
+        "group_filtering": true,
+        "mouth_alpha": 0.92,
+        "brow_alpha": 0.78,
+        "mouth_velocity": 24.0,
+        "cavity_shading": true
+      }
+    }
+  ],
+  "repeats": 3,
+  "scl_sha256": "c51a47b584b212c54f869d71352921801f6b0ca37090099e1b343edc96b1b7ab",
+  "resolution": [
+    256,
+    256
+  ],
+  "reference_sha256": "04b718e0e9dc9245dbc10a5b7e54ec0f47a399c3735ad1ca2913a2f92b598ce5",
+  "process_peak_rss_mib": 49.4765625,
+  "process_cpu_percent_one_core": 99.98199038151581,
+  "elapsed_s": 26.14643949299989,
+  "protocol": "One untimed first-frame warm-up per renderer/repetition; alternating renderer order per frame and repetition. Render stage only; no source inference, video writer, image histogram, or plotting inside timed render calls. Decode is outside render timing."
+}

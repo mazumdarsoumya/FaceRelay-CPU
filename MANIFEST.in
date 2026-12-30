@@ -1,0 +1,6 @@
+include README.md AUTHORS.md CHANGELOG.md CITATION.cff LICENSE THIRD_PARTY_NOTICES.md DATASET_CARD.md constraints.txt requirements.txt
+recursive-include docs *.md
+recursive-include examples *.md *.py
+recursive-include scripts *.sh *.py
+recursive-include tests *.py *.scl
+recursive-include assets *.md

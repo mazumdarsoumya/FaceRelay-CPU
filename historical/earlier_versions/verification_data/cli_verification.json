@@ -1,0 +1,121 @@
+[
+  {
+    "check": "help",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.1400051360001271
+  },
+  {
+    "check": "doctor",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.28435851299991555
+  },
+  {
+    "check": "demo",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 1.26809513399985
+  },
+  {
+    "check": "encode",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.23639036699978533
+  },
+  {
+    "check": "inspect",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.15235232700024426
+  },
+  {
+    "check": "decode",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.40715642499981186
+  },
+  {
+    "check": "benchmark",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.16789762799999153
+  },
+  {
+    "check": "experiment",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.22581122899964612
+  },
+  {
+    "check": "compare",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.2245656489999419
+  },
+  {
+    "check": "stream",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.5324420130000362
+  },
+  {
+    "check": "portrait_retarget",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 0.6076253779997387
+  },
+  {
+    "check": "portrait_stream",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 1.032124887000009
+  },
+  {
+    "check": "second_reference",
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "matched": true,
+    "seconds": 4.268062082000142
+  },
+  {
+    "check": "live_external_limit",
+    "exit_code": 2,
+    "expected_exit_code": 2,
+    "matched": true,
+    "seconds": 0.1469090310001775
+  },
+  {
+    "check": "invalid_reference",
+    "exit_code": 2,
+    "expected_exit_code": 2,
+    "matched": true,
+    "seconds": 0.14192813099998602
+  },
+  {
+    "check": "no_live_fixture",
+    "exit_code": 2,
+    "expected_exit_code": 2,
+    "matched": true,
+    "seconds": 0.13778960299987375
+  },
+  {
+    "check": "pytest_external_limit",
+    "exit_code": 1,
+    "expected_exit_code": 1,
+    "matched": true,
+    "seconds": 0.019460301999970397
+  }
+]

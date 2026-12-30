@@ -1,0 +1,274 @@
+test_all_command_help (test_cli.CLITests.test_all_command_help) ... ok
+test_cli_help (test_cli.CLITests.test_cli_help) ... ok
+test_compare (test_cli.CLITests.test_compare) ... ok
+test_demo_inspect_decode_csv (test_cli.CLITests.test_demo_inspect_decode_csv) ... ok
+test_doctor (test_cli.CLITests.test_doctor) ... ok
+test_error_is_actionable (test_cli.CLITests.test_error_is_actionable) ... ok
+test_experiment (test_cli.CLITests.test_experiment) ... ok
+test_inplace_output_rejected (test_cli.CLITests.test_inplace_output_rejected) ... ok
+test_invalid_bits (test_cli.CLITests.test_invalid_bits) ... ok
+test_missing_input (test_cli.CLITests.test_missing_input) ... ok
+test_synthetic_encode_benchmark (test_cli.CLITests.test_synthetic_encode_benchmark) ... ok
+test_blank_image_detection (test_cli.PerceptionIntegrationTests.test_blank_image_detection) ... skipped 'Requires the pinned MediaPipe dependency and explicitly installed task model'
+test_real_face_schema (test_cli.PerceptionIntegrationTests.test_real_face_schema) ... skipped 'Requires the pinned MediaPipe dependency and explicitly installed task model'
+test_channel_masks_deltas (test_codec.BinaryTests.test_channel_masks_deltas) ... ok
+test_deadband_accumulation (test_codec.BinaryTests.test_deadband_accumulation) ... ok
+test_delta_randomized (test_codec.BinaryTests.test_delta_randomized) ... ok
+test_entropy_all_bytes_and_empty (test_codec.BinaryTests.test_entropy_all_bytes_and_empty) ... ok
+test_entropy_codebook_prefix (test_codec.BinaryTests.test_entropy_codebook_prefix) ... ok
+test_entropy_invalid_blocks (test_codec.BinaryTests.test_entropy_invalid_blocks) ... ok
+test_entropy_randomized (test_codec.BinaryTests.test_entropy_randomized) ... ok
+test_entropy_really_compresses (test_codec.BinaryTests.test_entropy_really_compresses) ... ok
+test_header_corruption_and_version (test_codec.BinaryTests.test_header_corruption_and_version) ... ok
+test_header_round_trip (test_codec.BinaryTests.test_header_round_trip) ... ok
+test_header_truncation (test_codec.BinaryTests.test_header_truncation) ... ok
+test_invalid_delta_mask_and_trailing (test_codec.BinaryTests.test_invalid_delta_mask_and_trailing) ... ok
+test_packet_every_byte_corruption (test_codec.BinaryTests.test_packet_every_byte_corruption) ... ok
+test_packet_serialization (test_codec.BinaryTests.test_packet_serialization) ... ok
+test_packet_truncation (test_codec.BinaryTests.test_packet_truncation) ... ok
+test_signed_varints (test_codec.BinaryTests.test_signed_varints) ... ok
+test_unsigned_varints (test_codec.BinaryTests.test_unsigned_varints) ... ok
+test_varint_rejection (test_codec.BinaryTests.test_varint_rejection) ... ok
+test_bad_delta_does_not_mutate_reference (test_codec.EndToEndTests.test_bad_delta_does_not_mutate_reference) ... ok
+test_file_corrupt_packet (test_codec.EndToEndTests.test_file_corrupt_packet) ... ok
+test_file_missing_end_and_trailing_data (test_codec.EndToEndTests.test_file_missing_end_and_trailing_data) ... ok
+test_file_round_trip_and_actual_size (test_codec.EndToEndTests.test_file_round_trip_and_actual_size) ... ok
+test_intra_delta_round_trips_all_bits (test_codec.EndToEndTests.test_intra_delta_round_trips_all_bits) ... ok
+test_lost_intra_requires_later_intra (test_codec.EndToEndTests.test_lost_intra_requires_later_intra) ... ok
+test_next_intra_recovers_lost_delta (test_codec.EndToEndTests.test_next_intra_recovers_lost_delta) ... ok
+test_no_refresh_ablation_exposes_desync (test_codec.EndToEndTests.test_no_refresh_ablation_exposes_desync) ... ok
+test_random_sequences_round_trip (test_codec.EndToEndTests.test_random_sequences_round_trip) ... ok
+test_raw_float_baseline (test_codec.EndToEndTests.test_raw_float_baseline) ... ok
+test_reject_unused_pose_code (test_codec.EndToEndTests.test_reject_unused_pose_code) ... ok
+test_unknown_per_channel_threshold (test_codec.EndToEndTests.test_unknown_per_channel_threshold) ... ok
+test_all_expression_levels (test_codec.QuantizationTests.test_all_expression_levels) ... ok
+test_bitpacking (test_codec.QuantizationTests.test_bitpacking) ... ok
+test_bitpacking_padding (test_codec.QuantizationTests.test_bitpacking_padding) ... ok
+test_expression_boundaries (test_codec.QuantizationTests.test_expression_boundaries) ... ok
+test_expression_error_bound (test_codec.QuantizationTests.test_expression_error_bound) ... ok
+test_invalid_quantizer_input (test_codec.QuantizationTests.test_invalid_quantizer_input) ... ok
+test_semantic_randomized (test_codec.QuantizationTests.test_semantic_randomized) ... ok
+test_signed_pose_all_levels (test_codec.QuantizationTests.test_signed_pose_all_levels) ... ok
+test_channel_sets (test_codec.StateTests.test_channel_sets) ... ok
+test_config_errors (test_codec.StateTests.test_config_errors) ... ok
+test_ema_is_causal (test_codec.StateTests.test_ema_is_causal) ... ok
+test_finite_validation (test_codec.StateTests.test_finite_validation) ... ok
+test_immutable_state (test_codec.StateTests.test_immutable_state) ... ok
+test_invalid_schema (test_codec.StateTests.test_invalid_schema) ... ok
+test_mapping_and_missing (test_codec.StateTests.test_mapping_and_missing) ... ok
+test_network_config_errors (test_codec.StateTests.test_network_config_errors) ... ok
+test_normalization (test_codec.StateTests.test_normalization) ... ok
+test_one_euro_bounded (test_codec.StateTests.test_one_euro_bounded) ... ok
+test_output_name_validation (test_codec.StateTests.test_output_name_validation) ... ok
+test_pose_matrix_round_trip (test_codec.StateTests.test_pose_matrix_round_trip) ... ok
+test_pose_rejects_invalid (test_codec.StateTests.test_pose_rejects_invalid) ... ok
+test_synthetic_determinism_motion (test_codec.StateTests.test_synthetic_determinism_motion) ... ok
+test_timestamp_validation (test_codec.StateTests.test_timestamp_validation) ... ok
+test_cache_disabled_without_explicit_directory (test_portrait_capture.CaptureTests.test_cache_disabled_without_explicit_directory) ... ok
+test_capture_headless_actionable (test_portrait_capture.CaptureTests.test_capture_headless_actionable) ... ok
+test_capture_uses_pressed_frame_and_same_source (test_portrait_capture.CaptureTests.test_capture_uses_pressed_frame_and_same_source) ... ok
+test_explicit_capture_parses (test_portrait_capture.CaptureTests.test_explicit_capture_parses) ... ok
+test_invalid_save_extension (test_portrait_capture.CaptureTests.test_invalid_save_extension) ... ok
+test_invalid_snapshot (test_portrait_capture.CaptureTests.test_invalid_snapshot) ... ok
+test_live_fixture_is_blocked_before_camera (test_portrait_capture.CaptureTests.test_live_fixture_is_blocked_before_camera) ... ok
+test_live_no_reference_parses (test_portrait_capture.CaptureTests.test_live_no_reference_parses) ... ok
+test_missing_reference_no_substitution (test_portrait_capture.CaptureTests.test_missing_reference_no_substitution) ... ok
+test_real_video_fixture_blocked (test_portrait_capture.CaptureTests.test_real_video_fixture_blocked) ... ok
+test_reference_pose_is_neutral_for_self_capture (test_portrait_capture.CaptureTests.test_reference_pose_is_neutral_for_self_capture) ... ok
+test_save_only_when_requested (test_portrait_capture.CaptureTests.test_save_only_when_requested) ... ok
+test_save_reference_cannot_alias_motion_output (test_portrait_capture.CaptureTests.test_save_reference_cannot_alias_motion_output) ... ok
+test_session_appearance_isolation (test_portrait_capture.CaptureTests.test_session_appearance_isolation) ... ok
+test_shared_preprocessing_validates_landmarks (test_portrait_capture.CaptureTests.test_shared_preprocessing_validates_landmarks) ... ok
+test_snapshot_no_disk_default_and_exact_appearance (test_portrait_capture.CaptureTests.test_snapshot_no_disk_default_and_exact_appearance) ... ok
+test_wrong_identity_cache_rejected_even_with_forged_key (test_portrait_capture.CaptureTests.test_wrong_identity_cache_rejected_even_with_forged_key) ... ok
+test_asymmetric_frown (test_portrait_geometry.PortraitGeometryTests.test_asymmetric_frown) ... ok
+test_asymmetric_smile (test_portrait_geometry.PortraitGeometryTests.test_asymmetric_smile) ... ok
+test_background_modes (test_portrait_geometry.PortraitGeometryTests.test_background_modes) ... ok
+test_blink_aperture_monotonic (test_portrait_geometry.PortraitGeometryTests.test_blink_aperture_monotonic) ... ok
+test_blink_bypasses_slow_velocity_limit (test_portrait_geometry.PortraitGeometryTests.test_blink_bypasses_slow_velocity_limit) ... ok
+test_brow_down_and_inner_up (test_portrait_geometry.PortraitGeometryTests.test_brow_down_and_inner_up) ... ok
+test_brows (test_portrait_geometry.PortraitGeometryTests.test_brows) ... ok
+test_constant_state_no_flicker (test_portrait_geometry.PortraitGeometryTests.test_constant_state_no_flicker) ... ok
+test_deterministic_rendering (test_portrait_geometry.PortraitGeometryTests.test_deterministic_rendering) ... ok
+test_extreme_semantic_clamping (test_portrait_geometry.PortraitGeometryTests.test_extreme_semantic_clamping) ... ok
+test_eye_wide_and_squint (test_portrait_geometry.PortraitGeometryTests.test_eye_wide_and_squint) ... ok
+test_frame_dimensions_dtype_range (test_portrait_geometry.PortraitGeometryTests.test_frame_dimensions_dtype_range) ... ok
+test_geometry_continuity (test_portrait_geometry.PortraitGeometryTests.test_geometry_continuity) ... ok
+test_infinity_rejection (test_portrait_geometry.PortraitGeometryTests.test_infinity_rejection) ... ok
+test_invalid_pose_limit (test_portrait_geometry.PortraitGeometryTests.test_invalid_pose_limit) ... ok
+test_jaw_aperture_monotonic (test_portrait_geometry.PortraitGeometryTests.test_jaw_aperture_monotonic) ... ok
+test_jaw_close_restoration (test_portrait_geometry.PortraitGeometryTests.test_jaw_close_restoration) ... ok
+test_jaw_upper_face_stability (test_portrait_geometry.PortraitGeometryTests.test_jaw_upper_face_stability) ... ok
+test_left_blink (test_portrait_geometry.PortraitGeometryTests.test_left_blink) ... ok
+test_mask_dimensions (test_portrait_geometry.PortraitGeometryTests.test_mask_dimensions) ... ok
+test_mesh_construction (test_portrait_geometry.PortraitGeometryTests.test_mesh_construction) ... ok
+test_mesh_topology_stable (test_portrait_geometry.PortraitGeometryTests.test_mesh_topology_stable) ... ok
+test_missing_semantic_channels (test_portrait_geometry.PortraitGeometryTests.test_missing_semantic_channels) ... ok
+test_mouth_close_control (test_portrait_geometry.PortraitGeometryTests.test_mouth_close_control) ... ok
+test_mouth_interior_rendering (test_portrait_geometry.PortraitGeometryTests.test_mouth_interior_rendering) ... ok
+test_mouth_shape_width (test_portrait_geometry.PortraitGeometryTests.test_mouth_shape_width) ... ok
+test_nan_rejection (test_portrait_geometry.PortraitGeometryTests.test_nan_rejection) ... ok
+test_neutral_geometry (test_portrait_geometry.PortraitGeometryTests.test_neutral_geometry) ... ok
+test_neutral_reference_appearance (test_portrait_geometry.PortraitGeometryTests.test_neutral_reference_appearance) ... ok
+test_non_recursive_texture (test_portrait_geometry.PortraitGeometryTests.test_non_recursive_texture) ... ok
+test_pitch_direction (test_portrait_geometry.PortraitGeometryTests.test_pitch_direction) ... ok
+test_pose_clamping (test_portrait_geometry.PortraitGeometryTests.test_pose_clamping) ... ok
+test_random_extreme_geometry (test_portrait_geometry.PortraitGeometryTests.test_random_extreme_geometry) ... ok
+test_renderer_close (test_portrait_geometry.PortraitGeometryTests.test_renderer_close) ... ok
+test_renderer_reset (test_portrait_geometry.PortraitGeometryTests.test_renderer_reset) ... ok
+test_right_blink (test_portrait_geometry.PortraitGeometryTests.test_right_blink) ... ok
+test_roll_direction (test_portrait_geometry.PortraitGeometryTests.test_roll_direction) ... ok
+test_safe_pose_expression_grid (test_portrait_geometry.PortraitGeometryTests.test_safe_pose_expression_grid) ... ok
+test_timestamp_validation (test_portrait_geometry.PortraitGeometryTests.test_timestamp_validation) ... ok
+test_triangulation_deterministic (test_portrait_geometry.PortraitGeometryTests.test_triangulation_deterministic) ... ok
+test_triangulation_rejects_duplicates (test_portrait_geometry.PortraitGeometryTests.test_triangulation_rejects_duplicates) ... ok
+test_yaw_direction (test_portrait_geometry.PortraitGeometryTests.test_yaw_direction) ... ok
+test_cache_hit_without_inference (test_portrait_geometry.ReferenceProfileTests.test_cache_hit_without_inference) ... ok
+test_cache_key_resolution_and_content_invalidation (test_portrait_geometry.ReferenceProfileTests.test_cache_key_resolution_and_content_invalidation) ... ok
+test_cache_refresh_requests_preprocessing (test_portrait_geometry.ReferenceProfileTests.test_cache_refresh_requests_preprocessing) ... ok
+test_corrupt_profile (test_portrait_geometry.ReferenceProfileTests.test_corrupt_profile) ... ok
+test_invalid_output_dimensions (test_portrait_geometry.ReferenceProfileTests.test_invalid_output_dimensions) ... ok
+test_invalid_reference_image (test_portrait_geometry.ReferenceProfileTests.test_invalid_reference_image) ... ok
+test_no_face_reference_integration (test_portrait_geometry.ReferenceProfileTests.test_no_face_reference_integration) ... skipped 'Requires MediaPipe and model asset'
+test_non_square_fixture (test_portrait_geometry.ReferenceProfileTests.test_non_square_fixture) ... ok
+test_profile_invalid_mask (test_portrait_geometry.ReferenceProfileTests.test_profile_invalid_mask) ... ok
+test_profile_invalid_triangles (test_portrait_geometry.ReferenceProfileTests.test_profile_invalid_triangles) ... ok
+test_profile_nan_rejected (test_portrait_geometry.ReferenceProfileTests.test_profile_nan_rejected) ... ok
+test_profile_output_size_mismatch (test_portrait_geometry.ReferenceProfileTests.test_profile_output_size_mismatch) ... ok
+test_profile_serialization (test_portrait_geometry.ReferenceProfileTests.test_profile_serialization) ... ok
+test_reference_loading (test_portrait_geometry.ReferenceProfileTests.test_reference_loading) ... ok
+test_reference_too_small (test_portrait_geometry.ReferenceProfileTests.test_reference_too_small) ... ok
+test_benchmark_profile_cli (test_portrait_pipeline.PortraitCLITests.test_benchmark_profile_cli) ... ok
+test_inplace_output_guard (test_portrait_pipeline.PortraitCLITests.test_inplace_output_guard) ... ok
+test_invalid_portrait_dimensions (test_portrait_pipeline.PortraitCLITests.test_invalid_portrait_dimensions) ... ok
+test_portrait_demo_cli (test_portrait_pipeline.PortraitCLITests.test_portrait_demo_cli) ... ok
+test_portrait_help (test_portrait_pipeline.PortraitCLITests.test_portrait_help) ... ok
+test_portrait_render_cli (test_portrait_pipeline.PortraitCLITests.test_portrait_render_cli) ... ok
+test_portrait_retarget_synthetic_cli (test_portrait_pipeline.PortraitCLITests.test_portrait_retarget_synthetic_cli) ... ok
+test_portrait_stream_synthetic_cli (test_portrait_pipeline.PortraitCLITests.test_portrait_stream_synthetic_cli) ... ok
+test_prepare_fixture_cli (test_portrait_pipeline.PortraitCLITests.test_prepare_fixture_cli) ... ok
+test_prepare_invalid_reference_cli (test_portrait_pipeline.PortraitCLITests.test_prepare_invalid_reference_cli) ... ok
+test_real_video_retarget_integration (test_portrait_pipeline.PortraitCLITests.test_real_video_retarget_integration) ... skipped 'Requires MediaPipe/model and explicitly supplied consented video/reference integration assets'
+test_bounded_worker_renders_final_state (test_portrait_pipeline.PortraitPipelineTests.test_bounded_worker_renders_final_state) ... ok
+test_corrupt_scl_rejected (test_portrait_pipeline.PortraitPipelineTests.test_corrupt_scl_rejected) ... ok
+test_latest_queue_capacity (test_portrait_pipeline.PortraitPipelineTests.test_latest_queue_capacity) ... ok
+test_latest_queue_preserves_recovery (test_portrait_pipeline.PortraitPipelineTests.test_latest_queue_preserves_recovery) ... ok
+test_loss_simulation_determinism (test_portrait_pipeline.PortraitPipelineTests.test_loss_simulation_determinism) ... ok
+test_packet_loss_recovery (test_portrait_pipeline.PortraitPipelineTests.test_packet_loss_recovery) ... ok
+test_renderer_recovers_on_intra (test_portrait_pipeline.PortraitPipelineTests.test_renderer_recovers_on_intra) ... ok
+test_same_motion_two_references (test_portrait_pipeline.PortraitPipelineTests.test_same_motion_two_references) ... ok
+test_scl_to_portrait_frame (test_portrait_pipeline.PortraitPipelineTests.test_scl_to_portrait_frame) ... ok
+test_source_independence_after_removal (test_portrait_pipeline.PortraitPipelineTests.test_source_independence_after_removal) ... ok
+test_threaded_queue_handoff (test_portrait_pipeline.PortraitPipelineTests.test_threaded_queue_handoff) ... ok
+test_v1_binary_fixture_compatibility (test_portrait_pipeline.PortraitPipelineTests.test_v1_binary_fixture_compatibility) ... ok
+test_worker_shutdown_wakes_idle_thread (test_portrait_pipeline.PortraitPipelineTests.test_worker_shutdown_wakes_idle_thread) ... ok
+test_scl_to_video (test_portrait_pipeline.PortraitVideoTests.test_scl_to_video) ... ok
+test_video_frame_validation (test_portrait_pipeline.PortraitVideoTests.test_video_frame_validation) ... ok
+test_video_irregular_timestamp_hold (test_portrait_pipeline.PortraitVideoTests.test_video_irregular_timestamp_hold) ... ok
+test_video_timestamps_nominal_grid (test_portrait_pipeline.PortraitVideoTests.test_video_timestamps_nominal_grid) ... ok
+test_all_loss (test_streaming.StreamingTests.test_all_loss) ... ok
+test_bitrate_from_bytes (test_streaming.StreamingTests.test_bitrate_from_bytes) ... ok
+test_concealment_modes (test_streaming.StreamingTests.test_concealment_modes) ... ok
+test_jitter_corruption (test_streaming.StreamingTests.test_jitter_corruption) ... ok
+test_jitter_missing_late_duplicate (test_streaming.StreamingTests.test_jitter_missing_late_duplicate) ... ok
+test_jitter_reordering (test_streaming.StreamingTests.test_jitter_reordering) ... ok
+test_late_packets_are_losses (test_streaming.StreamingTests.test_late_packets_are_losses) ... ok
+test_latency_measurement_summary (test_streaming.StreamingTests.test_latency_measurement_summary) ... ok
+test_metrics_known_error (test_streaming.StreamingTests.test_metrics_known_error) ... ok
+test_network_reproducibility (test_streaming.StreamingTests.test_network_reproducibility) ... ok
+test_queue_is_bounded (test_streaming.StreamingTests.test_queue_is_bounded) ... ok
+test_renderers_change_with_semantics (test_streaming.StreamingTests.test_renderers_change_with_semantics) ... ok
+test_session_file_and_csv_accounting (test_streaming.StreamingTests.test_session_file_and_csv_accounting) ... ok
+test_session_loss_recovery (test_streaming.StreamingTests.test_session_loss_recovery) ... ok
+test_session_reordering_with_budget (test_streaming.StreamingTests.test_session_reordering_with_budget) ... ok
+test_zero_loss_and_delay (test_streaming.StreamingTests.test_zero_loss_and_delay) ... ok
+test_aligned_pixel_identity (test_v22_evaluation.EvaluationMetricsTests.test_aligned_pixel_identity) ... ok
+test_alignment_does_not_reflect (test_v22_evaluation.EvaluationMetricsTests.test_alignment_does_not_reflect) ... ok
+test_alignment_rejects_degenerate (test_v22_evaluation.EvaluationMetricsTests.test_alignment_rejects_degenerate) ... ok
+test_blink_detection_gaps_not_reported_as_complete_events (test_v22_evaluation.EvaluationMetricsTests.test_blink_detection_gaps_not_reported_as_complete_events) ... ok
+test_blink_one_to_one (test_v22_evaluation.EvaluationMetricsTests.test_blink_one_to_one) ... ok
+test_metrics_deterministic (test_v22_evaluation.EvaluationMetricsTests.test_metrics_deterministic) ... ok
+test_mouth_error_localized (test_v22_evaluation.EvaluationMetricsTests.test_mouth_error_localized) ... ok
+test_nan_metric_rejection (test_v22_evaluation.EvaluationMetricsTests.test_nan_metric_rejection) ... ok
+test_no_blink_events_scores_undefined (test_v22_evaluation.EvaluationMetricsTests.test_no_blink_events_scores_undefined) ... ok
+test_normalized_aperture_scale_invariant (test_v22_evaluation.EvaluationMetricsTests.test_normalized_aperture_scale_invariant) ... ok
+test_pareto_frontier (test_v22_evaluation.EvaluationMetricsTests.test_pareto_frontier) ... ok
+test_pose_wrap (test_v22_evaluation.EvaluationMetricsTests.test_pose_wrap) ... ok
+test_similarity_removes_scale_rotation_translation (test_v22_evaluation.EvaluationMetricsTests.test_similarity_removes_scale_rotation_translation) ... ok
+test_ssim_identity_and_distortion (test_v22_evaluation.EvaluationMetricsTests.test_ssim_identity_and_distortion) ... ok
+test_timestamp_validation (test_v22_evaluation.EvaluationMetricsTests.test_timestamp_validation) ... ok
+test_trajectory_known_error (test_v22_evaluation.EvaluationMetricsTests.test_trajectory_known_error) ... ok
+test_unavailable_channels_excluded (test_v22_evaluation.EvaluationMetricsTests.test_unavailable_channels_excluded) ... ok
+test_undefined_correlation_not_fabricated (test_v22_evaluation.EvaluationMetricsTests.test_undefined_correlation_not_fabricated) ... ok
+test_blind_study_no_fabricated_responses (test_v22_evaluation.V22PipelineTests.test_blind_study_no_fabricated_responses) ... ok
+test_comparison_protects_source_in_output_tree (test_v22_evaluation.V22PipelineTests.test_comparison_protects_source_in_output_tree) ... ERROR:root:Choose a comparison output directory separate from the input stream, source, reference, profile, and model.
+ok
+test_face_evaluator_with_controlled_observations (test_v22_evaluation.V22PipelineTests.test_face_evaluator_with_controlled_observations) ... ok
+test_live_fixture_rejected (test_v22_evaluation.V22PipelineTests.test_live_fixture_rejected) ... ERROR:root:Live mode must use your own appearance. Remove --fixture to capture your webcam portrait, or supply --reference with your own image.
+ok
+test_missing_portrait_reference_errors (test_v22_evaluation.V22PipelineTests.test_missing_portrait_reference_errors) ... usage: semanticodec portrait render [-h] [--report REPORT] [--profile]
+                                    (--reference REFERENCE | --reference-profile REFERENCE_PROFILE | --fixture {0,1})
+                                    [--width WIDTH] [--height HEIGHT]
+                                    [--portrait-smoothing {none,ema,one-euro}]
+                                    [--portrait-alpha PORTRAIT_ALPHA]
+                                    [--yaw-limit YAW_LIMIT]
+                                    [--pitch-limit PITCH_LIMIT]
+                                    [--roll-limit ROLL_LIMIT]
+                                    [--expression-gain EXPRESSION_GAIN]
+                                    [--velocity-limit VELOCITY_LIMIT]
+                                    [--background {reference,solid,blur}]
+                                    [--warp-backend {auto,numpy,opencv}]
+                                    [--framing {face,contain}]
+                                    [--absolute-expressions]
+                                    [--jaw-gain JAW_GAIN]
+                                    [--mouth-gain MOUTH_GAIN]
+                                    [--smile-gain SMILE_GAIN]
+                                    [--blink-gain BLINK_GAIN]
+                                    [--blink-response BLINK_RESPONSE]
+                                    [--brow-gain BROW_GAIN]
+                                    [--pose-gain POSE_GAIN] [--uniform-filter]
+                                    [--cache-dir CACHE_DIR] [--no-cache]
+                                    [--refresh-cache] [--model MODEL]
+                                    [--packet-loss PACKET_LOSS]
+                                    [--jitter-ms JITTER_MS]
+                                    [--delay-ms DELAY_MS]
+                                    [--reorder-probability REORDER_PROBABILITY]
+                                    [--corruption CORRUPTION]
+                                    [--playout-ms PLAYOUT_MS]
+                                    [--burst-loss BURST_LOSS] [--seed SEED]
+                                    [--concealment {hold,decay,velocity}]
+                                    input output
+semanticodec portrait render: error: one of the arguments --reference --reference-profile --fixture is required
+ok
+test_new_cli_help (test_v22_evaluation.V22PipelineTests.test_new_cli_help) ... ok
+test_no_stock_fallback_invalid_reference (test_v22_evaluation.V22PipelineTests.test_no_stock_fallback_invalid_reference) ... ERROR:root:Reference image cannot be read ('missing_sender_photo.jpg'). Supply your actual JPG/PNG filename. For webcam self-capture, run portrait live without --reference.
+ok
+test_original_scl_fixture_readable (test_v22_evaluation.V22PipelineTests.test_original_scl_fixture_readable) ... ok
+test_packet_loss_shared_state_and_recovery (test_v22_evaluation.V22PipelineTests.test_packet_loss_shared_state_and_recovery) ... ok
+test_rate_from_actual_file_bytes (test_v22_evaluation.V22PipelineTests.test_rate_from_actual_file_bytes) ... ok
+test_same_scl_state_digest (test_v22_evaluation.V22PipelineTests.test_same_scl_state_digest) ... ok
+test_scl_prefix_preserves_motion_packets (test_v22_evaluation.V22PipelineTests.test_scl_prefix_preserves_motion_packets) ... ok
+test_source_video_unavailable_scl_render (test_v22_evaluation.V22PipelineTests.test_source_video_unavailable_scl_render) ... ok
+test_video_pixel_evaluator_identity_control (test_v22_evaluation.V22PipelineTests.test_video_pixel_evaluator_identity_control) ... ok
+test_batch_warp_matches_v21_coordinates (test_v22_renderer.V22RendererTests.test_batch_warp_matches_v21_coordinates) ... ok
+test_filter_causality (test_v22_renderer.V22RendererTests.test_filter_causality) ... ok
+test_framing_invalidates_cache (test_v22_renderer.V22RendererTests.test_framing_invalidates_cache) ... ok
+test_gain_bounds (test_v22_renderer.V22RendererTests.test_gain_bounds) ... ok
+test_group_filter_faster_mouth (test_v22_renderer.V22RendererTests.test_group_filter_faster_mouth) ... ok
+test_invalid_cached_crop (test_v22_renderer.V22RendererTests.test_invalid_cached_crop) ... ok
+test_jaw_gain_improves_control_range (test_v22_renderer.V22RendererTests.test_jaw_gain_improves_control_range) ... ok
+test_missing_reference_channels_preserve_appearance (test_v22_renderer.V22RendererTests.test_missing_reference_channels_preserve_appearance) ... ok
+test_reference_baseline_finite_validation (test_v22_renderer.V22RendererTests.test_reference_baseline_finite_validation) ... ok
+test_reference_baseline_identity (test_v22_renderer.V22RendererTests.test_reference_baseline_identity) ... ok
+test_reference_baseline_unknown_channel (test_v22_renderer.V22RendererTests.test_reference_baseline_unknown_channel) ... ok
+test_reference_blink_full_closure (test_v22_renderer.V22RendererTests.test_reference_blink_full_closure) ... ok
+test_reference_crop_no_padding (test_v22_renderer.V22RendererTests.test_reference_crop_no_padding) ... ok
+test_reference_texture_remains_read_only (test_v22_renderer.V22RendererTests.test_reference_texture_remains_read_only) ... ok
+test_release_and_format_versions (test_v22_renderer.V22RendererTests.test_release_and_format_versions) ... ok
+test_renderer_accepts_no_source_frame (test_v22_renderer.V22RendererTests.test_renderer_accepts_no_source_frame) ... ok
+test_same_timestamp_idempotent (test_v22_renderer.V22RendererTests.test_same_timestamp_idempotent) ... ok
+
+----------------------------------------------------------------------
+Ran 233 tests in 21.812s
+
+OK (skipped=4)

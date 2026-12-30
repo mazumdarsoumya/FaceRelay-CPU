@@ -1,0 +1,4 @@
+53bc3ada897ff6fe5ac982d5451bb048135a638b82dd3d5d9e51b1d30255ea10  SemantiCodec-Lite-Soumya-MazumdarV2.2.zip
+aad7fd041380f94a2f841e611db1f76b7b67553e68c31a58a1e893f7953a3a84  SemantiCodec-Lite-Soumya-MazumdarV2.zip
+989b9abc79139738bd62b188c960647bd2f94a12375f691829112522df530e38  SemantiCodec-Lite-Soumya-MazumdarV2.1.zip
+dd7030d375dd8db6e5af14f331ad7b573d6990fef368cc6e7013bfe23e1edf90  SemantiCodec-Lite-Soumya-Mazumdar.zip

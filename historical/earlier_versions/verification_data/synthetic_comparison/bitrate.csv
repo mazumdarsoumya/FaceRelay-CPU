@@ -1,0 +1,2 @@
+frames,duration_s,semantic_payload_bytes,packet_bytes,container_header_bytes,end_packet_bytes,file_bytes,semantic_kbps,packet_kbps,payload_bits_per_frame,packet_bits_per_frame,average_packet_bytes,reference_initialization_bytes,reference_note
+180,6.000000333333333,2102,7142,889,28,8059,2.802666510962972,9.52266613762966,93.42222222222222,317.4222222222222,39.67777777777778,49970,"One-time selected reference bytes, not semantic packets. Profile/transport negotiation bytes and audio are excluded."

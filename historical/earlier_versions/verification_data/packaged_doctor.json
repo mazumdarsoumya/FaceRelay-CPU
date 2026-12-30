@@ -1,0 +1,52 @@
+{
+  "codec_version": "0.2.2",
+  "python": "3.12.14",
+  "os": "Linux",
+  "os_release": "6.18.44",
+  "architecture": "x86_64",
+  "apple_silicon": false,
+  "numpy": "2.3.5",
+  "Pillow": "12.3.0",
+  "mediapipe": null,
+  "opencv": null,
+  "ffmpeg_available": true,
+  "selected_backend": "CPU / NumPy; MediaPipe CPU delegate for perception",
+  "model_available": false,
+  "camera": "not probed; use doctor --camera to explicitly open and release camera 0",
+  "torch": null,
+  "cuda_available": false,
+  "mps_available": false,
+  "self_test": {
+    "codec_round_trip": "PASS",
+    "entropy_round_trip": "PASS",
+    "packet_crc": "PASS",
+    "lost_delta_recovery": "PASS",
+    "frames": 40
+  },
+  "portrait": {
+    "renderer": "deterministic CPU",
+    "renderer_version": "0.2.2",
+    "comparison_protocol": "same SCL1 + same profile; frozen V2.1 baseline included",
+    "live_reference": "current webcam capture or explicitly supplied user image; fixtures blocked",
+    "persistent_reference_cache_default": "disabled",
+    "available": true,
+    "custom_training_required": false,
+    "fine_tuning_required": false,
+    "identity_training_required": false,
+    "renderer_training_required": false,
+    "cpu_supported": true,
+    "gpu_required": false,
+    "cuda_required": false,
+    "mps_required": false,
+    "reference_preprocessing": "install perception extra and model for new photographs; prepared profiles and fixtures work offline",
+    "video_writer_available": true,
+    "self_test": {
+      "portrait_render": "PASS",
+      "jaw_response": "PASS",
+      "neutral_restoration": "PASS",
+      "fixture": "fictional image / manual test geometry",
+      "mediapipe_tested": false
+    }
+  },
+  "perception_setup": "python -m pip install -e '.[perception]'; semanticodec model"
+}

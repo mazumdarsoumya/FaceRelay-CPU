@@ -1,0 +1,53 @@
+{
+  "frames_rendered": 12,
+  "frames_decoded": 12,
+  "video_frames_written": 12,
+  "output_duration_s": 0.4,
+  "output_resolution": [
+    128,
+    128
+  ],
+  "output_bytes": 3604,
+  "configuration": {
+    "width": 128,
+    "height": 128,
+    "smoothing": "ema",
+    "alpha": 0.72,
+    "yaw_limit": 15,
+    "pitch_limit": 12,
+    "roll_limit": 15,
+    "expression_gain": 0.85,
+    "velocity_limit": 12,
+    "background": "reference",
+    "backend": "auto",
+    "framing": "face",
+    "reference_relative": true,
+    "jaw_gain": 1.5,
+    "mouth_gain": 1.0,
+    "smile_gain": 1.0,
+    "blink_gain": 1.0,
+    "blink_response": 1.6,
+    "brow_gain": 1.0,
+    "pose_gain": 1.0,
+    "group_filtering": true,
+    "mouth_alpha": 0.92,
+    "brow_alpha": 0.78,
+    "mouth_velocity": 24.0,
+    "cavity_shading": true
+  },
+  "warp_backend": "numpy-bilinear",
+  "scope": "Installed-package explicit fictional synthetic demo; no real camera or MediaPipe integration. Not used as the primary CPU performance comparison.",
+  "from_scl_frames": 12,
+  "source_pixels_used_by_portrait_renderer": false,
+  "ffprobe_verified": {
+    "width": 128,
+    "height": 128,
+    "fps": 30,
+    "frames": 12,
+    "duration_s": 0.4,
+    "files": [
+      "portrait.mp4",
+      "from_scl.mp4"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "environment": {
+    "codec_version": "0.2.2",
+    "python": "3.12.14",
+    "os": "Linux",
+    "os_release": "6.18.35",
+    "architecture": "x86_64",
+    "apple_silicon": false,
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0",
+    "mediapipe": null,
+    "opencv": null,
+    "ffmpeg_available": true,
+    "selected_backend": "CPU / NumPy; MediaPipe CPU delegate for perception"
+  },
+  "package_source_and_fixture_bytes": 458149,
+  "installed_distribution_bytes": {
+    "numpy": 69120734,
+    "Pillow": 21060926,
+    "mediapipe": null,
+    "opencv-python": null
+  },
+  "help_startup_ms": [
+    189.74971599982382,
+    164.18776899990917,
+    148.56245999999373,
+    148.15561400064325,
+    164.8876260005636
+  ],
+  "startup_mean_ms": 163.10863700018672,
+  "startup_p95_ms": 184.77729799997178,
+  "scope": "Cold process startup with normal OS filesystem caches; --help, no perception asset initialization. Distribution file sizes are logical installed bytes, not compressed downloads, unique disk blocks, or a complete environment size. Missing extras are null."
+}
