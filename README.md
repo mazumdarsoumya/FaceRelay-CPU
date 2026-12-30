@@ -275,4 +275,4 @@ Manuscript authors, in order: Soumya Mazumdar, Vineet Kumar Rakesh, Tapas Samant
 
 ## Acknowledgments and disclosures
 
-The authors thank the creators of the GRID, RAVDESS and CREMA-D corpora. An AI system (Claude, Anthropic) was used to write software, run the experiments and draft text, this documentation included. The authors are responsible for the content.
+The authors thank the creators of the GRID, RAVDESS and CREMA-D corpora. The authors are responsible for the content.
